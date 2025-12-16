@@ -1,0 +1,14 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.cache
+*.hw
+*.sim
+*.runs
+*.ip_user_files
+*.srcs/*/ip
+
+# OS
+Thumbs.db
+.DS_Store
